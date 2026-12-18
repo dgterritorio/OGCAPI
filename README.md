@@ -92,6 +92,10 @@ docker compose exec matomo bash -c 'echo "proxy_uri_header = 1" >> /var/www/html
 ```bash
 docker run --rm -it --name dcv -v $(pwd):/input pmsipilot/docker-compose-viz render --force --no-volumes -m image docker-compose.yml
 ```
+## Generate Software Bill of Materials (SBOM)
+
+To update the SBOM files in the ./sbom folder, use the `./generate-sbom.sh` script. This is necessary every time you update the tag of an image.
+
 
 ## License
 
